@@ -2,7 +2,12 @@
 
 **Cooling Topology, Tier Asymmetry, and Buried-Isolation Design**
 
-**Status:** An earlier version of this work, *Cooling Topology Reverses the Reliability Bottleneck in Multi-Tier CFETs*, is under review at IEEE JXCDC (Journal on Exploratory Solid-State Computational Devices and Circuits). This page reports the corrected results, which will go into the revision (see Section 5).
+> **Publication status: under review at IEEE.** A manuscript reporting this work by Tushar Dudeja and Nawaz Shafi has been submitted to *IEEE Journal on Exploratory Solid-State Computational Devices and Circuits (JXCDC)* and is currently under peer review.
+>
+> This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
+>
+> The figures, tables and summary results here are shared by the authors under IEEE's policy permitting authors to post their own work on a personal website or public repository. Please cite the published article once it appears; until then, contact the authors before reusing any material. The submitted version is titled *Cooling Topology Reverses the Reliability Bottleneck in Multi-Tier CFETs*; this page reports the corrected results that will go into the revision (see Section 5).
+
 **Authors:** Tushar Dudeja, Nawaz Shafi, Vellore Institute of Technology (VIT)
 
 ## Abstract
