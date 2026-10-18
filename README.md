@@ -2,12 +2,12 @@
 
 **Cooling Topology, Tier Asymmetry, and Buried-Isolation Design**
 
-**Status:** Manuscript under review, IEEE JXCDC (Journal on Exploratory Solid-State Computational Devices and Circuits)
+**Status:** An earlier version of this work, *Cooling Topology Reverses the Reliability Bottleneck in Multi-Tier CFETs*, is under review at IEEE JXCDC (Journal on Exploratory Solid-State Computational Devices and Circuits). This page reports the corrected results, which will go into the revision (see Section 5).
 **Authors:** Tushar Dudeja, Nawaz Shafi, Vellore Institute of Technology (VIT)
 
 ## Abstract
 
-As logic scaling transitions from planar and gate-all-around transistors to vertically stacked Complementary FETs (CFETs), each device tier in a multi-tier stack self-heats to a distinct temperature and ages under bias stress at a distinct rate, while following a distinct thermal path to the heat sink. This work uses coupled electro-thermal-reliability TCAD simulation of a 4-tier stacked CFET, calibrated against an independently published 15 nm scaled CFET device, to determine whether the reliability-limiting tier depends on heat-sink topology. Across a cooling-topology sweep spanning substrate-dominant to top-dominant heat extraction, the top tier is found to be hottest and to degrade fastest in every configuration tested: the identity of the bottleneck tier is invariant, while the magnitude of the inter-tier temperature spread compresses by 6.8 times under favorable cooling. A single self-consistent coupled simulation further shows the top-tier pFET and nFET degrading 4.8 to 6.3 times and 2.3 to 2.8 times faster than their bottom-tier counterparts under NBTI and PBTI stress respectively, with a tier-resolved degradation exponent that varies systematically with local temperature. These results establish that architecture, not cooling strategy, determines which tier limits multi-tier CFET reliability, providing a topology-independent design rule together with a quantified buried-dielectric-isolation lever for margin improvement.
+As logic scaling transitions from planar and gate-all-around transistors to vertically stacked Complementary FETs (CFETs), each device tier in a multi-tier stack self-heats to a distinct temperature and ages under bias stress at a distinct rate, while following a distinct thermal path to the heat sink. This work uses coupled electro-thermal-reliability TCAD simulation of a 4-tier stacked CFET whose geometry follows an independently published 15 nm scaled CFET device, to determine whether the reliability-limiting tier depends on heat-sink topology. Across a cooling-topology sweep spanning substrate-dominant to top-dominant heat extraction, the top tier is found to be hottest and to degrade fastest in every configuration tested: the identity of the bottleneck tier is invariant, while the magnitude of the inter-tier temperature spread compresses by 6.8 times under favorable cooling. A single self-consistent coupled simulation further shows the top-tier pFET and nFET degrading 4.8 to 6.3 times and 2.3 to 2.8 times faster than their bottom-tier counterparts under NBTI and PBTI stress respectively, with a tier-resolved degradation exponent that varies systematically with local temperature. These results establish that architecture, not cooling strategy, determines which tier limits multi-tier CFET reliability, providing a topology-independent design rule together with a quantified buried-dielectric-isolation lever for margin improvement.
 
 ---
 
@@ -19,7 +19,7 @@ If the answer is "yes," designers need a cooling-topology-specific reliability m
 
 ## 2. Approach
 
-We built a 4-tier stacked CFET in Synopsys Sentaurus TCAD, calibrated to an independently published 15 nm scaled CFET device (subthreshold swing within 1.5 mV/dec of the reference), and simulated it under a realistic range of cooling configurations, from substrate-dominant heat extraction to top-dominant heat extraction (sink ratio swept 0.02 to 50).
+We built a 4-tier stacked CFET in Synopsys Sentaurus TCAD, with geometry taken from an independently published 15 nm scaled CFET device (subthreshold swing within 1.5 mV/dec of the reference), and simulated it under a realistic range of cooling configurations, from substrate-dominant heat extraction to top-dominant heat extraction (sink ratio swept 0.02 to 50).
 
 <p align="center">
   <img src="figures/device_structure.png" alt="4-tier CFET device structure" width="520">
@@ -68,6 +68,7 @@ This gives chip designers a single, cooling-topology-independent rule: **fix the
 ## 5. Methodology notes (for the technically curious)
 
 - **Tool:** Synopsys Sentaurus TCAD (sde / sdevice / svisual), CLI batch mode.
+- **Scope of the numbers:** all four gates ran at the same work function (the TiN default, not separate n/p values). Same-type tier ratios, the tier ranking and temperature spreads are unaffected, because every tier carries the identical offset; absolute threshold voltage and on-current, and n-vs-p comparisons, are not reported here for that reason.
 - Every number above was independently re-derived on a corrected simulation mesh and cross-checked against a control run that reproduces an earlier, since-superseded result. The defect that caused the earlier result, and the correction trail, are documented as part of the manuscript's methodology.
 - [`decks/example_sde.cmd`](decks/example_sde.cmd) and [`decks/example_sdevice.cmd`](decks/example_sdevice.cmd) show the general shape of a Sentaurus deck. **All geometry, doping, and material values in these two files are generic placeholders**, not the decks used to produce any result here, and not the actual device design (see [License](#license)).
 
