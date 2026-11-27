@@ -2,11 +2,7 @@
 
 **Cooling Topology, Tier Asymmetry, and Buried-Isolation Design**
 
-> **Publication status: under review at IEEE.** A manuscript reporting this work by Tushar Dudeja and Nawaz Shafi has been submitted to *IEEE Journal on Exploratory Solid-State Computational Devices and Circuits (JXCDC)* and is currently under peer review.
->
-> This work has been submitted to the IEEE for possible publication. Copyright may be transferred without notice, after which this version may no longer be accessible.
->
-> The figures, tables and summary results here are shared by the authors under IEEE's policy permitting authors to post their own work on a personal website or public repository. Please cite the published article once it appears; until then, contact the authors before reusing any material. The submitted version is titled *Cooling Topology Reverses the Reliability Bottleneck in Multi-Tier CFETs*; this page reports the corrected results that will go into the revision (see Section 5).
+> **Status: unpublished research.** This study by Tushar Dudeja and Nawaz Shafi is not currently submitted to or under review at any journal. This page summarizes the corrected, verified results (see Section 5). Simulation decks and raw data are not released. Please contact the authors before reusing any material.
 
 **Authors:** Tushar Dudeja, Nawaz Shafi, Vellore Institute of Technology (VIT)
 
@@ -74,15 +70,15 @@ This gives chip designers a single, cooling-topology-independent rule: **fix the
 
 - **Tool:** Synopsys Sentaurus TCAD (sde / sdevice / svisual), CLI batch mode.
 - **Scope of the numbers:** all four gates ran at the same work function (the TiN default, not separate n/p values). Same-type tier ratios, the tier ranking and temperature spreads are unaffected, because every tier carries the identical offset; absolute threshold voltage and on-current, and n-vs-p comparisons, are not reported here for that reason.
-- Every number above was independently re-derived on a corrected simulation mesh and cross-checked against a control run that reproduces an earlier, since-superseded result. The defect that caused the earlier result, and the correction trail, are documented as part of the manuscript's methodology.
+- Every number above was independently re-derived on a corrected simulation mesh and cross-checked against a control run that reproduces an earlier, since-superseded result. The defect that caused the earlier result, and the correction trail, are documented in the project records.
 - [`decks/example_sde.cmd`](decks/example_sde.cmd) and [`decks/example_sdevice.cmd`](decks/example_sdevice.cmd) show the general shape of a Sentaurus deck. **All geometry, doping, and material values in these two files are generic placeholders**, not the decks used to produce any result here, and not the actual device design (see [License](#license)).
 
 ## 6. My role
 
 I designed and ran the full TCAD simulation campaign (device build, thermal calibration, cooling-topology sweep, and self-consistent aging simulations), wrote the extraction and analysis pipeline, and identified and corrected a geometric meshing defect that had produced a spurious result in an earlier version of this work. The invariant-bottleneck finding above is the corrected, verified result.
 
-**Skills demonstrated:** TCAD device simulation (Synopsys Sentaurus), semiconductor reliability physics (NBTI/PBTI, Arrhenius kinetics), coupled electro-thermal simulation, Python-based data extraction and analysis, scientific writing and peer review response.
+**Skills demonstrated:** TCAD device simulation (Synopsys Sentaurus), semiconductor reliability physics (NBTI/PBTI, Arrhenius kinetics), coupled electro-thermal simulation, Python-based data extraction and analysis, scientific writing.
 
 ## License
 
-See [LICENSE](LICENSE). All rights reserved. This repository is shared for demonstration purposes only (e.g. scholarship/fellowship review) and may not be reproduced, redistributed, or reused without the author's written permission. The associated manuscript is under peer review; simulation decks, raw data, and manuscript text are not included.
+See [LICENSE](LICENSE). All rights reserved. This repository documents unpublished research and may not be reproduced, redistributed, or reused without the authors' written permission. Simulation decks, raw data, and manuscript text are not included.
